@@ -1,36 +1,5 @@
 [
   {
-    "dt": 1797724800,
-    "weather": [
-      {
-        "id": 800,
-        "main": "Clear",
-        "description": "clear sky",
-        "icon": "01d"
-      }
-    ],
-    "main": {
-      "temp": 252.23,
-      "feels_like": 246.09,
-      "temp_min": 252.23,
-      "temp_max": 253.26,
-      "pressure": 1035,
-      "sea_level": 1035,
-      "grnd_level": 1025,
-      "humidity": 81,
-      "temp_kf": -1.03,
-      "dew_point": 250.07
-    },
-    "wind": {
-      "speed": 2.11,
-      "deg": 221,
-      "gust": 3.59
-    },
-    "clouds": {
-      "all": 0
-    }
-  },
-  {
     "dt": 1797735600,
     "weather": [
       {
@@ -41,16 +10,16 @@
       }
     ],
     "main": {
-      "temp": 255.7,
-      "feels_like": 248.7,
-      "temp_min": 255.7,
+      "temp": 254.74,
+      "feels_like": 247.74,
+      "temp_min": 254.74,
       "temp_max": 257.7,
-      "pressure": 1034,
-      "sea_level": 1034,
+      "pressure": 1035,
+      "sea_level": 1035,
       "grnd_level": 1023,
-      "humidity": 64,
-      "temp_kf": -2,
-      "dew_point": 251.04
+      "humidity": 69,
+      "temp_kf": -2.96,
+      "dew_point": 250.88
     },
     "wind": {
       "speed": 3.1,
@@ -72,16 +41,16 @@
       }
     ],
     "main": {
-      "temp": 258.63,
-      "feels_like": 251.86,
-      "temp_min": 258.63,
+      "temp": 256.84,
+      "feels_like": 249.84,
+      "temp_min": 256.84,
       "temp_max": 258.63,
-      "pressure": 1032,
-      "sea_level": 1032,
+      "pressure": 1033,
+      "sea_level": 1033,
       "grnd_level": 1021,
-      "humidity": 57,
-      "temp_kf": 0,
-      "dew_point": 250.68
+      "humidity": 63,
+      "temp_kf": -1.79,
+      "dew_point": 251.98
     },
     "wind": {
       "speed": 3.27,
@@ -89,7 +58,7 @@
       "gust": 3.94
     },
     "clouds": {
-      "all": 4
+      "all": 3
     }
   },
   {
@@ -1234,6 +1203,37 @@
       "speed": 2.78,
       "deg": 2,
       "gust": 5.05
+    },
+    "clouds": {
+      "all": 100
+    }
+  },
+  {
+    "dt": 1798156800,
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "overcast clouds",
+        "icon": "04d"
+      }
+    ],
+    "main": {
+      "temp": 254.88,
+      "feels_like": 247.88,
+      "temp_min": 254.88,
+      "temp_max": 254.88,
+      "pressure": 1028,
+      "sea_level": 1028,
+      "grnd_level": 1017,
+      "humidity": 58,
+      "temp_kf": 0,
+      "dew_point": 246.85
+    },
+    "wind": {
+      "speed": 3.69,
+      "deg": 9,
+      "gust": 5.08
     },
     "clouds": {
       "all": 100
