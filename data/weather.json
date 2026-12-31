@@ -1,27 +1,30 @@
 {
-  "dt": 1798738751,
+  "dt": 1798758059,
   "weather": [
     {
-      "id": 804,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04n"
+      "id": 601,
+      "main": "Snow",
+      "description": "snow",
+      "icon": "13d"
     }
   ],
   "main": {
-    "temp": 254.11,
-    "feels_like": 247.11,
-    "temp_min": 254.11,
-    "temp_max": 254.11,
-    "pressure": 1012,
-    "humidity": 89,
-    "sea_level": 1012,
-    "grnd_level": 1001
+    "temp": 251.19,
+    "feels_like": 244.19,
+    "temp_min": 251.19,
+    "temp_max": 251.19,
+    "pressure": 1013,
+    "humidity": 80,
+    "sea_level": 1013,
+    "grnd_level": 1002
   },
   "wind": {
-    "speed": 6.33,
-    "deg": 322,
-    "gust": 12.42
+    "speed": 7.12,
+    "deg": 325,
+    "gust": 14.1
+  },
+  "snow": {
+    "1h": 0.52
   },
   "clouds": {
     "all": 100
